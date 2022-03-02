@@ -1,6 +1,4 @@
-This page describes the different conventions used in project development. 
-
-## 🪟 Framework
+# 🪟 Framework
 
 The project uses the following frameworks:
 
@@ -10,7 +8,8 @@ The project uses the following frameworks:
 | [Storybook][storybook]     | An open-source tool for building UI components and pages in isolation.                                               | 
 | [Tailwindcss][tailwindcss] | A utility-first CSS framework packed with classes that can be composed to build any design, directly in your markup. |
 | [D3.js][d3js]              | A JavaScript library for manipulating documents based on data; used for building interactive data visualizations.    |  
-## 📁 Components
+
+# 📁 Components
 
 The Web UI consists of a set of components stored in the [./src/components][components] folder.
 
