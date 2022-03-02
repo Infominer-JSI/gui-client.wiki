@@ -1,4 +1,4 @@
-# Infominer Web UI
+# 🖥️ Infominer Web UI
 
 The Infominer Web UI is the web application that enables interaction with the [infominer][infominer] service.
 The application allows the user to:
