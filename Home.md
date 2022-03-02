@@ -9,9 +9,11 @@ The application allows the user to:
 - Create subsets by grouping documents using various machine learning methods
 - Compare the subsets via comparison statistics and visualizations
 
+To start using or contributing to this project - please address the [Project README][readme].
+
 
 [infominer]: https://github.com/Infominer-JSI/infominer
-
+[readme]: https://github.com/Infominer-JSI/web-ui/blob/main/README.md
 
 
 
