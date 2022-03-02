@@ -1,5 +1,3 @@
-# 🗃️ Conventions
-
 This page describes the different conventions used in project development. 
 
 ## 🪟 Framework
