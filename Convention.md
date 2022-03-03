@@ -1,4 +1,4 @@
-# 🪟 Framework
+# 🪟 Frameworks
 
 The project uses the following frameworks:
 
